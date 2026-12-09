@@ -1,0 +1,46 @@
+category,website,round,total_requests,matched_requests,distinct_tracker_domains,error,page_title,final_url
+Shopping,https://www.amazon.com/,1,245,111,34,,Amazon.com. Spend less. Smile more.,https://www.amazon.com/
+Shopping,https://www.walmart.com/,1,613,135,3,,Walmart | Save Money. Live better.,https://www.walmart.com/
+Shopping,https://www.target.com/,1,323,138,12,,Target : Expect More. Pay Less.,https://www.target.com/
+News,https://www.cnn.com/,1,130,13,4,,"Breaking News, Latest News and Videos | CNN",https://www.cnn.com/
+News,https://www.nbcnews.com/,1,444,181,35,,"NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",https://www.nbcnews.com/
+News,https://abcnews.go.com/,1,651,135,25,,"ABC News - Breaking News, Latest News and Videos",https://abcnews.com/
+Education,https://www.khanacademy.org/,1,215,5,3,,"Khan Academy | Free Online Courses, Lessons & Practice",https://www.khanacademy.org/
+Education,https://www.edx.org/,1,159,13,6,,"edX | Online Courses, Certificates & Degrees from Leading Institutions",https://www.edx.org/
+Education,https://www.coursera.org/,1,144,7,2,,"Coursera | Online Courses, Certificates, & Degrees",https://www.coursera.org/
+Shopping,https://www.amazon.com/,2,231,109,34,,Amazon.com. Spend less. Smile more.,https://www.amazon.com/
+Shopping,https://www.walmart.com/,2,612,134,3,,Walmart | Save Money. Live better.,https://www.walmart.com/
+Shopping,https://www.target.com/,2,312,132,12,,Target : Expect More. Pay Less.,https://www.target.com/
+News,https://www.cnn.com/,2,132,13,4,,"Breaking News, Latest News and Videos | CNN",https://www.cnn.com/
+News,https://www.nbcnews.com/,2,444,180,35,,"NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",https://www.nbcnews.com/
+News,https://abcnews.go.com/,2,647,133,25,,"ABC News - Breaking News, Latest News and Videos",https://abcnews.com/
+Education,https://www.khanacademy.org/,2,225,15,4,,"Khan Academy | Free Online Courses, Lessons & Practice",https://www.khanacademy.org/
+Education,https://www.edx.org/,2,159,13,6,,"edX | Online Courses, Certificates & Degrees from Leading Institutions",https://www.edx.org/
+Education,https://www.coursera.org/,2,144,7,2,,"Coursera | Online Courses, Certificates, & Degrees",https://www.coursera.org/
+Shopping,https://www.amazon.com/,3,244,111,34,,Amazon.com. Spend less. Smile more.,https://www.amazon.com/
+Shopping,https://www.walmart.com/,3,613,135,3,,Walmart | Save Money. Live better.,https://www.walmart.com/
+Shopping,https://www.target.com/,3,318,133,12,,Target : Expect More. Pay Less.,https://www.target.com/
+News,https://www.cnn.com/,3,132,13,4,,"Breaking News, Latest News and Videos | CNN",https://www.cnn.com/
+News,https://www.nbcnews.com/,3,439,178,35,,"NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",https://www.nbcnews.com/
+News,https://abcnews.go.com/,3,648,132,25,,"ABC News - Breaking News, Latest News and Videos",https://abcnews.com/
+Education,https://www.khanacademy.org/,3,217,8,4,,"Khan Academy | Free Online Courses, Lessons & Practice",https://www.khanacademy.org/
+Education,https://www.edx.org/,3,159,13,6,,"edX | Online Courses, Certificates & Degrees from Leading Institutions",https://www.edx.org/
+Education,https://www.coursera.org/,3,144,7,2,,"Coursera | Online Courses, Certificates, & Degrees",https://www.coursera.org/
+Shopping,https://www.amazon.com/,4,240,107,34,,Amazon.com. Spend less. Smile more.,https://www.amazon.com/
+Shopping,https://www.walmart.com/,4,612,134,3,,Walmart | Save Money. Live better.,https://www.walmart.com/
+Shopping,https://www.target.com/,4,318,131,12,,Target : Expect More. Pay Less.,https://www.target.com/
+News,https://www.cnn.com/,4,132,13,4,,"Breaking News, Latest News and Videos | CNN",https://www.cnn.com/
+News,https://www.nbcnews.com/,4,538,259,50,,"NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",https://www.nbcnews.com/
+News,https://abcnews.go.com/,4,651,134,25,,"ABC News - Breaking News, Latest News and Videos",https://abcnews.com/
+Education,https://www.khanacademy.org/,4,217,5,3,,"Khan Academy | Free Online Courses, Lessons & Practice",https://www.khanacademy.org/
+Education,https://www.edx.org/,4,160,13,6,,"edX | Online Courses, Certificates & Degrees from Leading Institutions",https://www.edx.org/
+Education,https://www.coursera.org/,4,144,7,2,,"Coursera | Online Courses, Certificates, & Degrees",https://www.coursera.org/
+Shopping,https://www.amazon.com/,5,264,120,34,,Amazon.com. Spend less. Smile more.,https://www.amazon.com/
+Shopping,https://www.walmart.com/,5,613,135,3,,Walmart | Save Money. Live better.,https://www.walmart.com/
+Shopping,https://www.target.com/,5,320,133,12,,Target : Expect More. Pay Less.,https://www.target.com/
+News,https://www.cnn.com/,5,132,13,4,,"Breaking News, Latest News and Videos | CNN",https://www.cnn.com/
+News,https://www.nbcnews.com/,5,440,180,34,,"NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC News",https://www.nbcnews.com/
+News,https://abcnews.go.com/,5,654,134,27,,"ABC News - Breaking News, Latest News and Videos",https://abcnews.com/
+Education,https://www.khanacademy.org/,5,218,8,4,,"Khan Academy | Free Online Courses, Lessons & Practice",https://www.khanacademy.org/
+Education,https://www.edx.org/,5,159,13,6,,"edX | Online Courses, Certificates & Degrees from Leading Institutions",https://www.edx.org/
+Education,https://www.coursera.org/,5,144,7,2,,"Coursera | Online Courses, Certificates, & Degrees",https://www.coursera.org/

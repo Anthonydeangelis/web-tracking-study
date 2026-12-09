@@ -1,0 +1,10 @@
+category,website,attempted_visits,valid_visits,distinct_tracker_domains,min_domains,max_domains,matched_requests,min_requests,max_requests
+Shopping,https://www.amazon.com/,5,5,34.00,34,34,111.60,107,120
+Shopping,https://www.walmart.com/,5,5,3.00,3,3,134.60,134,135
+Shopping,https://www.target.com/,5,5,12.00,12,12,133.40,131,138
+News,https://www.cnn.com/,5,5,4.00,4,4,13.00,13,13
+News,https://www.nbcnews.com/,5,5,37.80,34,50,195.60,178,259
+News,https://abcnews.go.com/,5,5,25.40,25,27,133.60,132,135
+Education,https://www.khanacademy.org/,5,5,3.60,3,4,8.20,5,15
+Education,https://www.edx.org/,5,5,6.00,6,6,13.00,13,13
+Education,https://www.coursera.org/,5,5,2.00,2,2,7.00,7,7
