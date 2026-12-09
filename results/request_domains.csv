@@ -1,0 +1,337 @@
+category,website,hostname,request_count,tracker_domain,tracking_categories,classification
+Shopping,https://www.amazon.com/,images-na.ssl-images-amazon.com,2,,,unclassified
+Shopping,https://www.amazon.com/,m.media-amazon.com,1,,,unclassified
+Shopping,https://www.amazon.com/,www.amazon.com,3,amazon.com,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.walmart.com/,b.wal.co,2,,,unclassified
+Shopping,https://www.walmart.com/,b.www.walmart.com,14,walmart.com,Ad Motivated Tracking,matched
+Shopping,https://www.walmart.com/,collector-pxu6b0qd2s.px-cloud.net,2,,,unclassified
+Shopping,https://www.walmart.com/,gum.criteo.com,2,criteo.com,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.walmart.com/,i5.walmartimages.com,472,,,unclassified
+Shopping,https://www.walmart.com/,ift.px-cloud.net,1,,,unclassified
+Shopping,https://www.walmart.com/,tpc.googlesyndication.com,1,googlesyndication.com,Ad Motivated Tracking,matched
+Shopping,https://www.walmart.com/,www.walmart.com,118,walmart.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,5724a75186d41b8e596a97e8892c1b5e.safeframe.googlesyndication.com,4,googlesyndication.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,ad.doubleclick.net,1,doubleclick.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,api.target.com,32,target.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,assets.adobedtm.com,4,adobedtm.com,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.target.com/,assets.targetimg1.com,105,,,unclassified
+Shopping,https://www.target.com/,captcha.px-cdn.net,2,,,unclassified
+Shopping,https://www.target.com/,carts.target.com,1,target.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,cdn.attn.tv,3,attn.tv,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.target.com/,cdn.dv.tech,3,,,unclassified
+Shopping,https://www.target.com/,cdn.p-n.io,1,,,unclassified
+Shopping,https://www.target.com/,cdn.speedcurve.com,1,,,unclassified
+Shopping,https://www.target.com/,client.px-cloud.net,4,,,unclassified
+Shopping,https://www.target.com/,cm.everesttech.net,1,everesttech.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,cm.g.doubleclick.net,1,doubleclick.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,collector-pxgwpp4wus.px-client.net,1,,,unclassified
+Shopping,https://www.target.com/,collector-pxgwpp4wus.px-cloud.net,8,,,unclassified
+Shopping,https://www.target.com/,crcldu.com,2,,,unclassified
+Shopping,https://www.target.com/,dpm.demdex.net,2,demdex.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,dvp.px-cloud.net,1,,,unclassified
+Shopping,https://www.target.com/,edge.adobedc.net,1,,,unclassified
+Shopping,https://www.target.com/,edge.fullstory.com,3,fullstory.com,"Analytics, Session Replay",matched
+Shopping,https://www.target.com/,ep1.adtrafficquality.google,2,,,unclassified
+Shopping,https://www.target.com/,ep2.adtrafficquality.google,3,,,unclassified
+Shopping,https://www.target.com/,events.attentivemobile.com,1,,,unclassified
+Shopping,https://www.target.com/,fonts.googleapis.com,2,,,unclassified
+Shopping,https://www.target.com/,fonts.gstatic.com,1,,,unclassified
+Shopping,https://www.target.com/,fst-ec.px-cloud.net,1,,,unclassified
+Shopping,https://www.target.com/,googleads.g.doubleclick.net,2,doubleclick.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,ift.px-cloud.net,2,,,unclassified
+Shopping,https://www.target.com/,maestro-ue1.tps.dv.tech,6,,,unclassified
+Shopping,https://www.target.com/,pagead2.googlesyndication.com,14,googlesyndication.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,ponos.zeronaught.com,1,,,unclassified
+Shopping,https://www.target.com/,pub.doubleverify.com,4,doubleverify.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,pub.dv.tech,3,,,unclassified
+Shopping,https://www.target.com/,redsky.target.com,10,target.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,resources.digital-cloud.medallia.com,3,,,unclassified
+Shopping,https://www.target.com/,ri.px-cloud.net,2,,,unclassified
+Shopping,https://www.target.com/,rs.fullstory.com,1,fullstory.com,"Analytics, Session Replay",matched
+Shopping,https://www.target.com/,sapphire-api.target.com,1,target.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,securepubads.g.doubleclick.net,10,doubleclick.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,target-us.attn.tv,2,attn.tv,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.target.com/,target.demdex.net,1,demdex.net,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,target.scene7.com,25,,,unclassified
+Shopping,https://www.target.com/,tpc.googlesyndication.com,6,googlesyndication.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,tps.doubleverify.com,3,doubleverify.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,vtrk.dv.tech,1,,,unclassified
+Shopping,https://www.target.com/,www.google.com,5,google.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,www.googleadservices.com,2,googleadservices.com,Ad Motivated Tracking,matched
+Shopping,https://www.target.com/,www.googletagmanager.com,1,googletagmanager.com,"Ad Motivated Tracking, Analytics",matched
+Shopping,https://www.target.com/,www.target.com,21,target.com,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,accounts.google.com,5,google.com,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,beacons-wbd.mediamelon.com,3,,,unclassified
+News,https://www.cnn.com/,cdn-media.brightline.tv,1,,,unclassified
+News,https://www.cnn.com/,cdn.optimizely.com,1,optimizely.com,Analytics,matched
+News,https://www.cnn.com/,cf.live.cnn.us.prd.media.max.com,2,,,unclassified
+News,https://www.cnn.com/,compute-weather.api.cnn.io,1,,,unclassified
+News,https://www.cnn.com/,cookies-data.onetrust.io,1,,,unclassified
+News,https://www.cnn.com/,default.any-any.prd.api.bolt.cnn.com,5,,,unclassified
+News,https://www.cnn.com/,events.brightline.tv,2,,,unclassified
+News,https://www.cnn.com/,fave.api.cnn.io,1,,,unclassified
+News,https://www.cnn.com/,fonts.googleapis.com,1,,,unclassified
+News,https://www.cnn.com/,google.com,1,google.com,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,imasdk.googleapis.com,1,,,unclassified
+News,https://www.cnn.com/,js.stripe.com,3,,,unclassified
+News,https://www.cnn.com/,lightning.cnn.com,1,,,unclassified
+News,https://www.cnn.com/,m.stripe.com,1,,,unclassified
+News,https://www.cnn.com/,m.stripe.network,2,,,unclassified
+News,https://www.cnn.com/,media.cnn.com,40,,,unclassified
+News,https://www.cnn.com/,pagead2.googlesyndication.com,4,googlesyndication.com,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,production.dataviz.cnn.io,3,,,unclassified
+News,https://www.cnn.com/,pubads.g.doubleclick.net,1,doubleclick.net,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,register.mediamelon.com,1,,,unclassified
+News,https://www.cnn.com/,registry.api.cnn.io,8,,,unclassified
+News,https://www.cnn.com/,tpc.googlesyndication.com,2,googlesyndication.com,Ad Motivated Tracking,matched
+News,https://www.cnn.com/,www.cnn.com,43,,,unclassified
+News,https://www.cnn.com/,www.gstatic.com,1,,,unclassified
+News,https://www.nbcnews.com/,8168974.fls.doubleclick.net,2,doubleclick.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,9f6bc946ffc84f39ba7761ec18f6d85f.mediatailor.us-east-1.amazonaws.com,2,,,unclassified
+News,https://www.nbcnews.com/,aamt.nbcnews.com,2,,,unclassified
+News,https://www.nbcnews.com/,aax-eu.amazon-adsystem.com,2,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,ad.doubleclick.net,2,doubleclick.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,adservice.google.com,1,google.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,ak.sail-horizon.com,1,sail-horizon.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,analytics.wywrd.com,1,,,unclassified
+News,https://www.nbcnews.com/,api.lightboxcdn.com,1,lightboxcdn.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,api.sail-personalize.com,1,,,unclassified
+News,https://www.nbcnews.com/,assets.adobedtm.com,43,adobedtm.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,beacon.lynx.cognitivlabs.com,3,,,unclassified
+News,https://www.nbcnews.com/,beacon.taboola.com,8,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,bttrack.com,1,bttrack.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,buy.tinypass.com,1,tinypass.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,c.amazon-adsystem.com,1,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,c.tvpixel.com,1,tvpixel.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,c2.piano.io,2,,,unclassified
+News,https://www.nbcnews.com/,capi.connatix.com,1,,,unclassified
+News,https://www.nbcnews.com/,cdn.cookielaw.org,12,,,unclassified
+News,https://www.nbcnews.com/,cdn.cxense.com,2,cxense.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,cdn.taboola.com,4,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,cdn.tinypass.com,1,tinypass.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,client.aps.amazon-adsystem.com,1,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,cm.g.doubleclick.net,7,doubleclick.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,cms.analytics.yahoo.com,1,yahoo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,collect.wingify.net,2,,,unclassified
+News,https://www.nbcnews.com/,collector-56153.tvsquared.com,2,tvsquared.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,comcluster.cxense.com,1,cxense.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,config.aps.amazon-adsystem.com,1,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,cookiesync.mparticle.com,2,,,unclassified
+News,https://www.nbcnews.com/,creativecdn.com,2,creativecdn.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,cs.media.net,1,media.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,csync.loopme.me,1,loopme.me,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,dpm.demdex.net,7,demdex.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,ds.reson8.com,1,reson8.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,dsum-sec.casalemedia.com,7,casalemedia.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,dsum.casalemedia.com,1,casalemedia.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,edge.wingify.net,6,,,unclassified
+News,https://www.nbcnews.com/,efcad85fded269f462c434c4c5f84654a17d4a77.cws.conviva.com,2,,,unclassified
+News,https://www.nbcnews.com/,entitlements.jwplayer.com,1,jwplayer.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,eus.rubiconproject.com,2,rubiconproject.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,experience.tinypass.com,1,tinypass.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,experiments.parsely.com,1,parsely.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,fonts.gstatic.com,2,,,unclassified
+News,https://www.nbcnews.com/,fpa-cdn.nbcnews.com,1,,,unclassified
+News,https://www.nbcnews.com/,fpa-events.nbcnews.com,1,,,unclassified
+News,https://www.nbcnews.com/,geolocation.onetrust.com,2,,,unclassified
+News,https://www.nbcnews.com/,gum.criteo.com,2,criteo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,hbopenbid.pubmatic.com,1,pubmatic.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,id.cxense.com,1,cxense.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,id.rlcdn.com,1,rlcdn.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,identity.mparticle.com,1,,,unclassified
+News,https://www.nbcnews.com/,image8.pubmatic.com,2,pubmatic.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,imprnjmp.taboola.com,1,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,ipv4.cws.conviva.com,1,,,unclassified
+News,https://www.nbcnews.com/,ipv4.ipv4.cws.conviva.com,2,,,unclassified
+News,https://www.nbcnews.com/,iteratehq.com,1,,,unclassified
+News,https://www.nbcnews.com/,jssdkcdns.mparticle.com,1,,,unclassified
+News,https://www.nbcnews.com/,live-oneapp-prd-news.akamaized.net,1,,,unclassified
+News,https://www.nbcnews.com/,live.primis.tech,1,,,unclassified
+News,https://www.nbcnews.com/,match.adsrvr.org,5,adsrvr.org,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,match.prod.bidr.io,3,bidr.io,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,match.sharethrough.com,1,sharethrough.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,media-cldnry.s-nbcnews.com,47,,,unclassified
+News,https://www.nbcnews.com/,mid.rkdms.com,1,rkdms.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,mps.nbcuni.com,2,,,unclassified
+News,https://www.nbcnews.com/,mssl.fwmrm.net,1,fwmrm.net,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,mt.ssai-oneapp.nbcuni.com,1,,,unclassified
+News,https://www.nbcnews.com/,nbcnewslive.akamaized.net,4,,,unclassified
+News,https://www.nbcnews.com/,nbcu.demdex.net,1,demdex.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,nbcu.track.securedvisit.com,1,securedvisit.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,nbcuni.demdex.net,1,demdex.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,nodeassets.nbcnews.com,108,,,unclassified
+News,https://www.nbcnews.com/,optiyield-data.opti-digital.com,1,,,unclassified
+News,https://www.nbcnews.com/,p.tvpixel.com,1,tvpixel.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,p1.parsely.com,1,parsely.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,pbs.optidigital.com,1,,,unclassified
+News,https://www.nbcnews.com/,pixel-us-east.rubiconproject.com,1,rubiconproject.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,pixel.rubiconproject.com,11,rubiconproject.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,pixel.tapad.com,2,tapad.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,platform.iteratehq.com,2,,,unclassified
+News,https://www.nbcnews.com/,pm-widget.taboola.com,2,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,prd.jwpltx.com,4,,,unclassified
+News,https://www.nbcnews.com/,prebid-server.rubiconproject.com,1,rubiconproject.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,prg.smartadserver.com,1,smartadserver.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,prodamdnewsencoding.akamaized.net,22,,,unclassified
+News,https://www.nbcnews.com/,pub.doubleverify.com,3,doubleverify.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,px.ads.linkedin.com,1,linkedin.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,rtb.openx.net,1,openx.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,s.amazon-adsystem.com,3,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,s.go-mpulse.net,2,go-mpulse.net,Analytics,matched
+News,https://www.nbcnews.com/,sb.scorecardresearch.com,4,scorecardresearch.com,Analytics,matched
+News,https://www.nbcnews.com/,scripts.opti-digital.com,3,,,unclassified
+News,https://www.nbcnews.com/,secure.adnxs.com,1,adnxs.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,securepubads.g.doubleclick.net,3,doubleclick.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,ssl.p.jwpcdn.com,6,,,unclassified
+News,https://www.nbcnews.com/,ssum.casalemedia.com,2,casalemedia.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,sync.a-mo.net,1,,,unclassified
+News,https://www.nbcnews.com/,sync.intentiq.com,1,intentiq.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,sync.ipredictive.com,1,ipredictive.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,sync.taboola.com,5,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,taboola-d.openx.net,2,openx.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,tag.researchnow.com,1,,,unclassified
+News,https://www.nbcnews.com/,targeting.unrulymedia.com,1,unrulymedia.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,token.rubiconproject.com,6,rubiconproject.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,trc.taboola.com,4,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,tru.am,2,,,unclassified
+News,https://www.nbcnews.com/,ups.analytics.yahoo.com,5,yahoo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,us-match.taboola.com,1,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,us-trc-events.taboola.com,1,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,us-u.openx.net,1,openx.net,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,us-vid-events.taboola.com,1,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,usasync01.admantx.com,1,,,unclassified
+News,https://www.nbcnews.com/,video-ads-module.ad-tech.nbcuni.com,1,,,unclassified
+News,https://www.nbcnews.com/,vidstat.taboola.com,13,taboola.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,www.google.com,2,google.com,Ad Motivated Tracking,matched
+News,https://www.nbcnews.com/,www.googletagmanager.com,1,googletagmanager.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,www.lightboxcdn.com,6,lightboxcdn.com,"Ad Motivated Tracking, Analytics",matched
+News,https://www.nbcnews.com/,www.nbcnews.com,7,,,unclassified
+News,https://abcnews.go.com/,27f19c7c68e3eadf7756fb7efdb661dd8909acf9.cws.conviva.com,1,,,unclassified
+News,https://abcnews.go.com/,27f19c7c68e3eadf7756fb7efdb661dd8909acf9.ipv4.cws.conviva.com,2,,,unclassified
+News,https://abcnews.go.com/,27f19c7c68e3eadf7756fb7efdb661dd8909acf9.ipv6.cws.conviva.com,2,,,unclassified
+News,https://abcnews.go.com/,4a8fc0d41d45085e1253f5ef2a2545e0.safeframe.googlesyndication.com,1,googlesyndication.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,abcnews.com,4,,,unclassified
+News,https://abcnews.go.com/,abcnews.go.com,1,,,unclassified
+News,https://abcnews.go.com/,abcnews.hb-api.omtrdc.net,2,omtrdc.net,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,ad.doubleclick.net,1,doubleclick.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,ads.pubmatic.com,1,pubmatic.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,assets-cdn.abcnews.com,54,,,unclassified
+News,https://abcnews.go.com/,assets-cdn.abcotvs.net,3,,,unclassified
+News,https://abcnews.go.com/,bcp.crwdcntrl.net,1,crwdcntrl.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,beacon.taboola.com,3,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,browser-intake-datadoghq.com,5,,,unclassified
+News,https://abcnews.go.com/,cdn-gl.imrworldwide.com,4,imrworldwide.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,cdn.abcotvs.com,5,,,unclassified
+News,https://abcnews.go.com/,cdn.cookielaw.org,11,,,unclassified
+News,https://abcnews.go.com/,cdn.delivrfy.cloud,1,,,unclassified
+News,https://abcnews.go.com/,cdn.disneyaccount.com,1,,,unclassified
+News,https://abcnews.go.com/,cdn.espn.com,1,,,unclassified
+News,https://abcnews.go.com/,cdn.mgaru.dev,1,,,unclassified
+News,https://abcnews.go.com/,cdn.taboola.com,3,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,census-web.scorecardresearch.com,1,scorecardresearch.com,Analytics,matched
+News,https://abcnews.go.com/,client-sdk-configs.bamgrid.com,1,,,unclassified
+News,https://abcnews.go.com/,cm.g.doubleclick.net,3,doubleclick.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,connectid.analytics.yahoo.com,1,yahoo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,dcf.espn.com,10,,,unclassified
+News,https://abcnews.go.com/,disney-entertainment.api.edge.bamgrid.com,1,,,unclassified
+News,https://abcnews.go.com/,disney-entertainment.playback.edge.bamgrid.com,2,,,unclassified
+News,https://abcnews.go.com/,disney.demdex.net,1,demdex.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,dmp.im-apps.net,1,,,unclassified
+News,https://abcnews.go.com/,ep1.adtrafficquality.google,2,,,unclassified
+News,https://abcnews.go.com/,ep2.adtrafficquality.google,3,,,unclassified
+News,https://abcnews.go.com/,fastcast.semfs.engsvc.go.com,1,,,unclassified
+News,https://abcnews.go.com/,global.imrworldwide.com,1,imrworldwide.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,google-bidout-d.openx.net,1,openx.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,googleads.g.doubleclick.net,2,doubleclick.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,gum.criteo.com,3,criteo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,hiveplayer-static.bamgrid.com,4,,,unclassified
+News,https://abcnews.go.com/,i.abcnewsfe.com,91,,,unclassified
+News,https://abcnews.go.com/,i79zj.publishers.tremorhub.com,1,tremorhub.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,id5-sync.com,1,id5-sync.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,ident.mygaru.com,1,,,unclassified
+News,https://abcnews.go.com/,images.taboola.com,12,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,invstatic101.creativecdn.com,1,creativecdn.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,js.appboycdn.com,1,,,unclassified
+News,https://abcnews.go.com/,linear-abcnews-akc-na-east-1.media.dssott.com,22,,,unclassified
+News,https://abcnews.go.com/,load77.exelator.com,1,exelator.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,loadus.exelator.com,1,exelator.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,log.go.com,7,,,unclassified
+News,https://abcnews.go.com/,login.disney.com,245,,,unclassified
+News,https://abcnews.go.com/,mab.chartbeat.com,1,chartbeat.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,match.adsrvr.org,2,adsrvr.org,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,oa.openxcdn.net,1,,,unclassified
+News,https://abcnews.go.com/,pagead2.googlesyndication.com,19,googlesyndication.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,pcs.bamgrid.com,3,,,unclassified
+News,https://abcnews.go.com/,ping.chartbeat.net,1,chartbeat.net,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,pinpoint.espn.com,1,,,unclassified
+News,https://abcnews.go.com/,pm-widget.taboola.com,2,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,rtb.openx.net,2,openx.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,s.abcnews.com,10,,,unclassified
+News,https://abcnews.go.com/,s.amazon-adsystem.com,2,amazon-adsystem.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,sb.scorecardresearch.com,4,scorecardresearch.com,Analytics,matched
+News,https://abcnews.go.com/,scripts.webcontentassessor.com,1,,,unclassified
+News,https://abcnews.go.com/,sdk.iad-01.braze.com,2,,,unclassified
+News,https://abcnews.go.com/,secure-dcr.imrworldwide.com,3,imrworldwide.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,secure.espn.com,1,,,unclassified
+News,https://abcnews.go.com/,secure.espncdn.com,1,,,unclassified
+News,https://abcnews.go.com/,securepubads.g.doubleclick.net,11,doubleclick.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,static-assets.bamgrid.com,1,,,unclassified
+News,https://abcnews.go.com/,static.chartbeat.com,2,chartbeat.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,static.criteo.net,1,criteo.net,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,sw88.go.com,2,,,unclassified
+News,https://abcnews.go.com/,tags.crwdcntrl.net,1,crwdcntrl.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,thrtle.com,1,thrtle.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,tjegpzlnzpnzijon3vlunwnv6ggze1796659811.nuid.imrworldwide.com,1,imrworldwide.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,tpc.googlesyndication.com,4,googlesyndication.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,trc.taboola.com,6,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,ups.analytics.yahoo.com,2,yahoo.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,ups.im-apps.net,1,,,unclassified
+News,https://abcnews.go.com/,us-trc-events.taboola.com,1,taboola.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,us-u.openx.net,3,openx.net,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,vision.fn-pz.com,4,,,unclassified
+News,https://abcnews.go.com/,www.google.com,10,google.com,Ad Motivated Tracking,matched
+News,https://abcnews.go.com/,www.googletagmanager.com,2,googletagmanager.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,www.googletagservices.com,1,googletagservices.com,"Ad Motivated Tracking, Analytics",matched
+News,https://abcnews.go.com/,www.gstatic.com,4,,,unclassified
+News,https://abcnews.go.com/,ytbwmwriyn5wgwcnwcsdbjgoapm8y1796659811.nuid.imrworldwide.com,1,imrworldwide.com,"Ad Motivated Tracking, Analytics",matched
+Education,https://www.khanacademy.org/,analytics.google.com,1,google.com,Ad Motivated Tracking,matched
+Education,https://www.khanacademy.org/,cdn.kastatic.org,67,,,unclassified
+Education,https://www.khanacademy.org/,connect.facebook.net,1,facebook.net,"Ad Motivated Tracking, Analytics",matched
+Education,https://www.khanacademy.org/,consent.trustarc.com,6,,,unclassified
+Education,https://www.khanacademy.org/,giving.gofundme.com,16,,,unclassified
+Education,https://www.khanacademy.org/,identity.mparticle.com,1,,,unclassified
+Education,https://www.khanacademy.org/,ingress.us2.rum-ingress-coralogix.com,2,,,unclassified
+Education,https://www.khanacademy.org/,js.stripe.com,11,,,unclassified
+Education,https://www.khanacademy.org/,jssdkcdns.mparticle.com,1,,,unclassified
+Education,https://www.khanacademy.org/,jssdks.mparticle.com,1,,,unclassified
+Education,https://www.khanacademy.org/,m.stripe.com,1,,,unclassified
+Education,https://www.khanacademy.org/,m.stripe.network,2,,,unclassified
+Education,https://www.khanacademy.org/,pageguard.feroot.com,2,,,unclassified
+Education,https://www.khanacademy.org/,pg.feroot.com,1,,,unclassified
+Education,https://www.khanacademy.org/,prod-whammy.content.classy.org,57,,,unclassified
+Education,https://www.khanacademy.org/,r.stripe.com,4,,,unclassified
+Education,https://www.khanacademy.org/,sessions.bugsnag.com,2,,,unclassified
+Education,https://www.khanacademy.org/,stats.g.doubleclick.net,1,doubleclick.net,Ad Motivated Tracking,matched
+Education,https://www.khanacademy.org/,transcend-cdn.com,10,,,unclassified
+Education,https://www.khanacademy.org/,www.google.com,3,google.com,Ad Motivated Tracking,matched
+Education,https://www.khanacademy.org/,www.googletagmanager.com,2,googletagmanager.com,"Ad Motivated Tracking, Analytics",matched
+Education,https://www.khanacademy.org/,www.gstatic.com,4,,,unclassified
+Education,https://www.khanacademy.org/,www.khanacademy.org,21,,,unclassified
+Education,https://www.edx.org/,api2.branch.io,2,branch.io,Analytics,matched
+Education,https://www.edx.org/,app.link,1,app.link,Analytics,matched
+Education,https://www.edx.org/,bam.nr-data.net,6,nr-data.net,Analytics,matched
+Education,https://www.edx.org/,beam.edx.org,7,,,unclassified
+Education,https://www.edx.org/,courses.edx.org,2,,,unclassified
+Education,https://www.edx.org/,geolocation.onetrust.com,1,,,unclassified
+Education,https://www.edx.org/,js-agent.newrelic.com,1,newrelic.com,Analytics,matched
+Education,https://www.edx.org/,sonic-ui.highereducation.com,2,,,unclassified
+Education,https://www.edx.org/,www.edx.org,135,,,unclassified
+Education,https://www.edx.org/,www.google-analytics.com,1,google-analytics.com,Analytics,matched
+Education,https://www.edx.org/,www.googletagmanager.com,2,googletagmanager.com,"Ad Motivated Tracking, Analytics",matched
+Education,https://www.coursera.org/,accounts.google.com,5,google.com,Ad Motivated Tracking,matched
+Education,https://www.coursera.org/,browser.sentry-cdn.com,1,sentry-cdn.com,Analytics,matched
+Education,https://www.coursera.org/,coursera_assets.s3.amazonaws.com,2,,,unclassified
+Education,https://www.coursera.org/,d3njjcbhbojbot.cloudfront.net,107,,,unclassified
+Education,https://www.coursera.org/,google.com,1,google.com,Ad Motivated Tracking,matched
+Education,https://www.coursera.org/,o75955.ingest.sentry.io,1,,,unclassified
+Education,https://www.coursera.org/,www.coursera.org,26,,,unclassified

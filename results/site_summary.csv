@@ -1,0 +1,10 @@
+category,website,total_requests,matched_requests,distinct_tracker_domains,error
+Shopping,https://www.amazon.com/,6,3,1,
+Shopping,https://www.walmart.com/,613,135,3,
+Shopping,https://www.target.com/,324,135,12,
+News,https://www.cnn.com/,135,14,4,
+News,https://www.nbcnews.com/,489,222,43,
+News,https://abcnews.go.com/,647,129,25,
+Education,https://www.khanacademy.org/,217,8,4,
+Education,https://www.edx.org/,160,13,6,
+Education,https://www.coursera.org/,143,7,2,
